@@ -19,6 +19,7 @@ IKON_KATEGORI = {
     "Alat Masak": ":material/cooking:",
     "Penerangan": ":material/flashlight_on:",
 }
+KATEGORI_ALAT = tuple(k for k in IKON_KATEGORI if k != "Semua")
 
 IKON_GUNUNG_SVG = (
     '<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" '
@@ -307,10 +308,19 @@ class HalamanKelolaKatalog:
     def isiDataAlat(self, alat=None):
         lama = alat or {}
         kunci = lama.get("idAlat", "baru")
+        kategori_awal = lama.get("kategori", "")
+        pilihan_kategori = list(KATEGORI_ALAT)
+        if kategori_awal and kategori_awal not in pilihan_kategori:
+            pilihan_kategori.append(kategori_awal)
         with st.form(f"form_{kunci}", clear_on_submit=False):
             data = {
                 "nama": st.text_input("Nama alat", lama.get("nama", ""), max_chars=80),
-                "kategori": st.text_input("Kategori", lama.get("kategori", ""), max_chars=40),
+                "kategori": st.selectbox(
+                    "Kategori",
+                    pilihan_kategori,
+                    index=pilihan_kategori.index(kategori_awal) if kategori_awal in pilihan_kategori else None,
+                    placeholder="Pilih kategori",
+                ) or "",
                 "deskripsi": st.text_area("Deskripsi", lama.get("deskripsi", ""), max_chars=1000, height=100),
                 "hargaPerMalam": int(st.number_input("Harga sewa per malam (Rp)", 0, 10_000_000,
                                                      lama.get("hargaPerMalam", 0), step=1000)),
