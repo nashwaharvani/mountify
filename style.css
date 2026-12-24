@@ -287,14 +287,14 @@ header[data-testid="stHeader"],
   backdrop-filter: blur(4px);
 }
 
-.mf-hero-title {
+.mf-hero .mf-hero-title {
   margin: 0 0 12px 0;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: clamp(2.15rem, 3.8vw, 3.15rem);
+  font-size: clamp(2.4rem, 4.2vw, 3.5rem);
   font-weight: 800;
   line-height: 1.04;
   letter-spacing: -0.04em;
-  color: #FFFFFF;
+  color: #FFFFFF !important;
 }
 
 .mf-hero-sub {
