@@ -18,14 +18,14 @@ IKON_KATEGORI = {
     "Perlengkapan Tidur": ":material/bed:",
     "Alat Masak": ":material/cooking:",
     "Penerangan": ":material/flashlight_on:",
-    "Pakaian Outdoor": ":material/category:",
-    "Alas Kaki": ":material/category:",
-    "Perlengkapan Trekking": ":material/category:",
-    "Perlengkapan Safety": ":material/category:",
-    "Perlengkapan Navigasi": ":material/category:",
-    "Aksesori Pendakian": ":material/category:",
-    "Perlengkapan Camping": ":material/category:",
-    "Paket Pendakian": ":material/category:",
+    "Pakaian Outdoor": ":material/checkroom:",
+    "Alas Kaki": ":material/hiking:",
+    "Perlengkapan Trekking": ":material/route:",
+    "Perlengkapan Safety": ":material/health_and_safety:",
+    "Perlengkapan Navigasi": ":material/explore:",
+    "Aksesori Pendakian": ":material/backpack:",
+    "Perlengkapan Camping": ":material/camping:",
+    "Paket Pendakian": ":material/luggage:",
 }
 KATEGORI_ALAT = tuple(k for k in IKON_KATEGORI if k != "Semua")
 
