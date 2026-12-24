@@ -18,6 +18,14 @@ IKON_KATEGORI = {
     "Perlengkapan Tidur": ":material/bed:",
     "Alat Masak": ":material/cooking:",
     "Penerangan": ":material/flashlight_on:",
+    "Pakaian Outdoor": ":material/category:",
+    "Alas Kaki": ":material/category:",
+    "Perlengkapan Trekking": ":material/category:",
+    "Perlengkapan Safety": ":material/category:",
+    "Perlengkapan Navigasi": ":material/category:",
+    "Aksesori Pendakian": ":material/category:",
+    "Perlengkapan Camping": ":material/category:",
+    "Paket Pendakian": ":material/category:",
 }
 KATEGORI_ALAT = tuple(k for k in IKON_KATEGORI if k != "Semua")
 
@@ -155,7 +163,11 @@ class HalamanKatalog:
             st.info("Belum ada alat")
             return
 
-        kategori_unik = ["Semua"] + sorted({a["kategori"] for a in daftarAlat})
+        kategori_tersedia = {a["kategori"] for a in daftarAlat}
+        kategori_unik = (
+            ["Semua"] + list(KATEGORI_ALAT)
+            + sorted(k for k in kategori_tersedia if k not in KATEGORI_ALAT)
+        )
         pilihan = st.pills(
             "Filter kategori",
             kategori_unik,
