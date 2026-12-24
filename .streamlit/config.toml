@@ -1,5 +1,26 @@
 [theme]
-primaryColor = "#2f6f4f"
+base = "light"
+primaryColor = "#2C4A30"
+backgroundColor = "#FAFAF6"
+secondaryBackgroundColor = "#EEEDE6"
+textColor = "#161A17"
+linkColor = "#2C4A30"
+borderColor = "#E0DFD6"
+greenColor = "#2C4A30"
+greenBackgroundColor = "#DFE6D6"
+greenTextColor = "#1F3622"
+redColor = "#B83B32"
+redBackgroundColor = "#F9E5E3"
+redTextColor = "#8E2922"
+dataframeBorderColor = "#E4E3DA"
+dataframeHeaderBackgroundColor = "#F3F2EC"
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+baseFontSize = 15
+baseRadius = "14px"
+buttonRadius = "14px"
+showWidgetBorder = true
+showSidebarBorder = false
 
 [client]
 toolbarMode = "minimal"

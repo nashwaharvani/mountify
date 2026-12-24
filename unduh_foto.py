@@ -8,17 +8,19 @@ from urllib.request import Request, urlopen
 from PIL import Image, ImageOps
 
 CARI = {  # nama: (kata kunci, lebar, tinggi)
-    "001": ("dome tent camping", 800, 800), "002": ("large family dome tent", 800, 800),
-    "003": ("hiking backpack", 800, 800), "004": ("mummy sleeping bag", 800, 800),
-    "005": ("sleeping mat foam roll", 800, 800), "006": ("portable gas camping stove", 800, 800),
-    "007": ("camping cookware pots", 800, 800), "008": ("headlamp", 800, 800),
-    "hero": ("Gunung Prau sunrise", 1600, 600), "login": ("hiker mountain Indonesia", 900, 1100),
+    "002": ("family tent camping", 800, 800),
+    "003": ("hiking backpack", 800, 800),
+    "004": ("sleeping bag camping", 800, 800),
+    "005": ("foam sleeping pad", 800, 800),
+    "006": ("backpacking stove", 800, 800),
+    "007": ("camping cookware", 800, 800),
+    "008": ("headlamp camping", 800, 800),
 }
 BEBAS = re.compile(r"^(cc0|public domain|cc by(-sa)? )", re.I)
 AGEN = {"User-Agent": "Mountify-tugas/1.0 (proyek kuliah)"}
 
 def ambil(url):
-    time.sleep(1)  # sopan terhadap server
+    time.sleep(2.5)  # sopan terhadap server
     return urlopen(Request(url, headers=AGEN), timeout=60).read()
 
 def unduh():
