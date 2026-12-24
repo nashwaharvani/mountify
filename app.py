@@ -115,7 +115,7 @@ suntik_css()
 
 try:
     store = ambil_store()
-    nomor = str(rahasia("nomor_admin", "6281234567890"))  # ganti dengan nomor Admin
+    nomor = str(rahasia("nomor_admin", "6282221040660"))  # ganti dengan nomor Admin
 
     if "menu_tujuan" in st.session_state:
         st.session_state.menu = st.session_state.pop("menu_tujuan")
